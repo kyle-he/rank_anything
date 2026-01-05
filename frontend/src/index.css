@@ -1,0 +1,122 @@
+@font-face {
+  font-family: 'LTPro';
+  src: url('/fonts/univers_ltpro.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LTPro';
+  src: url('/fonts/univers_ltpro_bold.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LTPro';
+  src: url('/fonts/univers_ltpro_bold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LTPro';
+  src: url('/fonts/univers_ltpro_bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'LTPro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  * {
+    @apply box-border;
+    font-family: 'LTPro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  body {
+    @apply m-0 leading-relaxed text-black min-h-screen;
+    background: #ffffff;
+    position: relative;
+    font-family: 'LTPro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  #root {
+    position: relative;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply mt-0;
+    font-weight: 700;
+    color: #000000;
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+  
+  p, label, span, div, input, textarea, button, a {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer utilities {
+  .dropshadow {
+    box-shadow: 2px 2px 0px 0px #808080;
+  }
+  
+  /* Typography - only two sizes */
+  .text-header {
+    font-size: 1.25rem; /* 20px */
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  
+  .text-body {
+    font-size: 1rem; /* 16px */
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  
+  /* Color scheme */
+  .color-olive { color: #668D3C; }
+  .color-teal { color: #007A62; }
+  .color-blue { color: #194898; }
+  .color-purple { color: #613393; }
+  .color-magenta { color: #A42067; }
+  .color-red { color: #C22032; }
+  .color-orange { color: #BC4C27; }
+  .color-yellow { color: #F8B719; }
+  
+  .bg-olive { background-color: #668D3C; }
+  .bg-teal { background-color: #007A62; }
+  .bg-blue { background-color: #194898; }
+  .bg-purple { background-color: #613393; }
+  .bg-magenta { background-color: #A42067; }
+  .bg-red { background-color: #C22032; }
+  .bg-orange { background-color: #BC4C27; }
+  .bg-yellow { background-color: #F8B719; }
+  
+  /* Button hover states - consistent darkening for colored buttons */
+  .btn-hover-teal:hover:not(:disabled) { background-color: #005a4f !important; }
+  .btn-hover-blue:hover:not(:disabled) { background-color: #153d7a !important; }
+  .btn-hover-purple:hover:not(:disabled) { background-color: #4d2875 !important; }
+  .btn-hover-red:hover:not(:disabled) { background-color: #9a1a26 !important; }
+  .btn-hover-olive:hover:not(:disabled) { background-color: #55782f !important; }
+  .btn-hover-white:hover:not(:disabled) { background-color: #f3f4f6 !important; }
+  .btn-hover-gray-light:hover:not(:disabled) { background-color: #d1d5db !important; }
+}

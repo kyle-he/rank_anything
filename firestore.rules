@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Lists are readable by everyone, writable by anyone
+    match /lists/{listId} {
+      allow read: if true;
+      allow create: if true;
+      allow update: if true;
+    }
+    
+    // Votes are readable by everyone, writable by anyone
+    match /votes/{voteId} {
+      allow read: if true;
+      allow create: if true;
+      allow delete: if true;
+    }
+    
+    // Results are readable by everyone, writable only by functions
+    match /results/{resultId} {
+      allow read: if true;
+      allow write: if false; // Only functions can write
+    }
+  }
+}
+
